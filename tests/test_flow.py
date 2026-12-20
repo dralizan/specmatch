@@ -35,7 +35,7 @@ def test_filter_ram_by_motherboard(ctx):
 @pytest.mark.case("CP-09", req="RF-02", rule="REG-04B", title="Elegir gabinete pequeno excluye GPU largas y placas ATX")
 def test_filter_by_case(ctx):
     gpus = ctx.engine.filter_compatible_options("GPU", ctx.ids("NR200P"))
-    assert {c["model"] for c in gpus["compatible"]} == {"Dual GeForce RTX 4060 OC 8GB", "GeForce RTX 4060 Ti VENTUS 2X 8GB", "PULSE Radeon RX 7800 XT 16GB", "TUF Gaming GeForce RTX 4070 Ti SUPER 16GB"}
+    assert {c["model"] for c in gpus["compatible"]} == {"Dual GeForce RTX 4060 OC 8GB", "GeForce RTX 4060 Ti VENTUS 2X BLACK 8G OC", "PULSE Radeon RX 7800 XT 16GB", "TUF Gaming GeForce RTX 4070 Ti SUPER 16GB"}
     assert {e["component"]["model"] for e in gpus["excluded"]} == {"GeForce RTX 4090 GAMING OC 24GB"}
     mbs = ctx.engine.filter_compatible_options("Motherboard", ctx.ids("NR200P"))
     assert mbs["compatible"] == []         # el catalogo no tiene placas ITX: todas se excluyen por REG-04A
