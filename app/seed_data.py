@@ -50,7 +50,7 @@ SOURCE_URLS = {
         "https://www.corsair.com/es/es/p/pc-cases/cc-9011200-ww/4000",
     "Dual GeForce RTX 4060 OC 8GB":
         "https://www.asus.com/mx/motherboards-components/graphics-cards/dual/dual-rtx4060-o8g/techspec/",
-    "GeForce RTX 4060 Ti VENTUS 2X 8GB":
+    "GeForce RTX 4060 Ti VENTUS 2X BLACK 8G OC":
         "https://mx.msi.com/Graphics-Card/GeForce-RTX-4060-Ti-VENTUS-2X-BLACK-8G-OC/Specification",
     "PULSE Radeon RX 7800 XT 16GB":
         "https://www.sapphiretech.com/es-es/consumer/pulse-radeon-rx-7800-xt-16g-gddr6",
@@ -148,9 +148,9 @@ CATALOG = [
     ("GPU", "ASUS", "Dual GeForce RTX 4060 OC 8GB", 5200,
      dict(length_mm=227, tdp_watts=115, pcie_version="4.0", performance_tier=2), {},
      "Longitud segun la variante del fabricante; potencia de 115 W es un valor de referencia pendiente de confirmacion especifica del fabricante."),
-    ("GPU", "MSI", "GeForce RTX 4060 Ti VENTUS 2X 8GB", 7200,
+    ("GPU", "MSI", "GeForce RTX 4060 Ti VENTUS 2X BLACK 8G OC", 7200,
      dict(length_mm=199, tdp_watts=160, pcie_version="4.0", performance_tier=3), {},
-     "Longitud y TDP segun la variante del fabricante (tarjeta de socio)."),
+     "Variante VENTUS 2X BLACK 8G OC segun la ficha oficial de MSI Mexico (160 W, 199 mm); la variante sin OC puede diferir."),
     ("GPU", "Sapphire", "PULSE Radeon RX 7800 XT 16GB", 10500,
      dict(length_mm=280, tdp_watts=266, pcie_version="4.0", performance_tier=4), {},
      "Potencia = Total Board Power de la ficha; la variante PULSE puede diferir ligeramente en longitud."),
@@ -164,8 +164,10 @@ CATALOG = [
     # ---------------- PSU (4) ----------------
     ("PSU", "Corsair", "CX550", 1100, dict(wattage=550, efficiency_rating="80 PLUS Bronze"), {}, None),
     ("PSU", "Cooler Master", "MWE 650 Bronze V2", 1300, dict(wattage=650, efficiency_rating="80 PLUS Bronze"), {}, None),
-    ("PSU", "Corsair", "RM750e", 2200, dict(wattage=750, efficiency_rating="80 PLUS Gold"), {}, None),
-    ("PSU", "Corsair", "RM1000x", 3600, dict(wattage=1000, efficiency_rating="80 PLUS Gold"), {}, None),
+    ("PSU", "Corsair", "RM750e", 2200, dict(wattage=750, efficiency_rating="80 PLUS Gold"), {},
+     "Corsair publica varias revisiones con distinto numero de parte; no se asigna SKU y se documenta la URL consultada."),
+    ("PSU", "Corsair", "RM1000x", 3600, dict(wattage=1000, efficiency_rating="80 PLUS Gold"), {},
+     "Corsair publica varias revisiones con distinto numero de parte; no se asigna SKU y se documenta la URL consultada."),
     # ---------------- Case (4) ----------------
     ("Case", "NZXT", "H510", 1600, dict(max_gpu_length_mm=381), dict(form_factors=["ATX", "mATX", "ITX"]), None),
     ("Case", "Cooler Master", "MasterBox NR200P", 2400, dict(max_gpu_length_mm=330), dict(form_factors=["ITX"]),
