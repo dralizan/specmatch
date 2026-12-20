@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}SpecMatch · Acceso de administración{% endblock %}
+{% block content %}
+<h1>Acceso de administración</h1>
+{% if notice %}<p class="msg-warn">{{ notice }}</p>{% endif %}
+<form id="login-form" class="panel narrow">
+  <label>Correo <input id="email" type="email" autocomplete="username" required></label>
+  <label>Contraseña <input id="password" type="password" autocomplete="current-password" required></label>
+  <button class="primary" type="submit">Entrar</button>
+  <p id="login-error" class="msg-error" role="alert" hidden></p>
+</form>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='login.js') }}"></script>{% endblock %}

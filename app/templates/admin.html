@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block title %}SpecMatch · Administración{% endblock %}
+{% block content %}
+<div class="between"><h1>Administración del catálogo</h1><button id="btn-logout" type="button">Cerrar sesión</button></div>
+<p id="admin-msg" class="msg-ok" role="status" hidden></p>
+<p id="admin-err" class="msg-error" role="alert" hidden></p>
+
+<section class="panel" aria-labelledby="a1">
+  <h2 id="a1">Componentes</h2>
+  <label class="inline">Categoría <select id="adm-cat"><option value="">Todas</option></select></label>
+  <div class="table-wrap"><table id="adm-table"><caption class="sr">Componentes (incluye dados de baja)</caption>
+  <thead><tr><th>ID</th><th>Categoría</th><th>Componente</th><th>Precio ref.</th><th>Estado</th><th>Acciones</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="panel" aria-labelledby="a2">
+  <h2 id="a2"><span id="form-title">Registrar componente</span></h2>
+  <form id="comp-form">
+    <input type="hidden" id="f-id">
+    <div class="grid2">
+      <label>Categoría <select id="f-cat" required></select></label>
+      <label>Marca <input id="f-brand" maxlength="60" required></label>
+      <label>Modelo <input id="f-model" maxlength="120" required></label>
+      <label>Precio de referencia (MXN) <input id="f-price" type="number" min="0"></label>
+    </div>
+    <fieldset><legend>Especificaciones técnicas</legend><div id="spec-fields" class="grid2"></div></fieldset>
+    <div class="actions"><button class="primary" type="submit">Guardar</button><button type="button" id="f-cancel">Cancelar edición</button></div>
+  </form>
+</section>
+
+<section class="panel" aria-labelledby="a3">
+  <h2 id="a3">Fuente técnica de un componente</h2>
+  <form id="src-form" class="grid2">
+    <label>Componente <select id="s-comp" required></select></label>
+    <label>Tipo <select id="s-type"><option value="manufacturer">Fabricante</option><option value="technical_document">Documento técnico</option><option value="other">Otro</option></select></label>
+    <label>URL <input id="s-url" type="url" required maxlength="300"></label>
+    <label>Versión de la especificación <input id="s-ver" maxlength="120"></label>
+    <label>Fecha de verificación <input id="s-date" type="date"></label>
+    <label>Notas de incertidumbre <input id="s-notes" maxlength="500"></label>
+    <div class="actions"><button class="primary" type="submit">Agregar fuente</button></div>
+  </form>
+</section>
+
+<section class="panel" aria-labelledby="a4">
+  <h2 id="a4">Soporte de CPU y BIOS (REG-02)</h2>
+  <form id="sup-form" class="grid2">
+    <label>Placa <select id="p-mb" required></select></label>
+    <label>CPU <select id="p-cpu" required></select></label>
+    <label>¿Soportado? <select id="p-sup"><option value="true">Sí</option><option value="false">No</option></select></label>
+    <label>BIOS mínima <input id="p-min" maxlength="40"></label>
+    <label>BIOS máxima <input id="p-max" maxlength="40"></label>
+    <div class="actions"><button class="primary" type="submit">Guardar soporte</button></div>
+  </form>
+  <div class="table-wrap"><table id="sup-table"><caption class="sr">Soporte registrado</caption>
+  <thead><tr><th>Placa</th><th>CPU</th><th>Soportado</th><th>BIOS mín.</th><th>BIOS máx.</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="panel" aria-labelledby="a5">
+  <h2 id="a5">Reglas de compatibilidad</h2>
+  <div class="table-wrap"><table id="rule-table"><caption class="sr">Reglas</caption>
+  <thead><tr><th>Código</th><th>Nombre</th><th>Severidad base</th><th>Activa</th></tr></thead><tbody></tbody></table></div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='admin.js') }}"></script>{% endblock %}

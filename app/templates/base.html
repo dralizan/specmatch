@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}SpecMatch{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="top">
+    <div class="brand">Spec<span>Match</span></div>
+    <nav aria-label="Principal">
+      <a href="{{ url_for('main.index') }}">Configurador</a>
+      <a href="{{ url_for('main.catalog_page') }}">Catálogo</a>
+      <a href="{{ url_for('main.admin_page') }}">Administración</a>
+    </nav>
+  </header>
+  <main id="main">{% block content %}{% endblock %}</main>
+  <footer class="foot">SpecMatch · Prototipo académico de Ingeniería de Software. Orientación basada en especificaciones públicas; verifique con la ficha vigente del fabricante.</footer>
+  <script src="{{ url_for('static', filename='common.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

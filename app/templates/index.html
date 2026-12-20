@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}SpecMatch · Configurador{% endblock %}
+{% block content %}
+<h1>Configurador de equipo</h1>
+<p class="lead">Elija un componente por categoría. El sistema muestra solo las opciones compatibles con lo ya elegido y le indica por qué se excluyen las demás.</p>
+<div class="layout">
+  <section aria-labelledby="h-config" class="panel">
+    <h2 id="h-config">1. Configuración</h2>
+    <div class="grid2">
+      <label>Nombre de la configuración
+        <input id="build-name" type="text" maxlength="100" value="Mi configuración"></label>
+      <label>Resolución objetivo
+        <select id="resolution"><option>1080p</option><option>1440p</option><option>4K</option></select></label>
+      <label>Tipo de uso
+        <select id="workload"><option value="gaming">Juegos</option><option value="workstation">Estación de trabajo</option><option value="general">Uso general</option></select></label>
+    </div>
+    <h2>2. Componentes</h2>
+    <div id="categories" class="cats"></div>
+    <div class="actions">
+      <button id="btn-validate" class="primary" type="button">Validar configuración</button>
+      <button id="btn-reset" type="button">Limpiar</button>
+    </div>
+    <p id="form-error" class="msg-error" role="alert" hidden></p>
+  </section>
+  <section aria-labelledby="h-res" class="panel" aria-live="polite">
+    <h2 id="h-res">3. Resultado</h2>
+    <div id="results"><p class="muted">Aún no hay resultados. Seleccione componentes y pulse «Validar configuración».</p></div>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='app.js') }}"></script>{% endblock %}

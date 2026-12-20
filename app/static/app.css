@@ -1,0 +1,50 @@
+:root{--ink:#1c2530;--muted:#4a5663;--line:#c9d1d9;--bg:#f4f6f8;--card:#ffffff;--brand:#0b5cad;
+--ok-bg:#e6f4ea;--ok-fg:#14532d;--warn-bg:#fff4e0;--warn-fg:#6b3f00;--fail-bg:#fdeaea;--fail-fg:#8a0f0f}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#12202e;color:#fff;padding:10px 20px}
+.brand{font-weight:700;font-size:1.3rem}.brand span{color:#6cb6ff}
+nav a{color:#fff;margin-right:16px;text-decoration:none;border-bottom:2px solid transparent}nav a:hover,nav a:focus{border-color:#6cb6ff}
+main{max-width:1200px;margin:0 auto;padding:16px}
+.foot{max-width:1200px;margin:24px auto;padding:0 16px;color:var(--muted);font-size:.85rem}
+h1{margin:.2em 0}.lead{color:var(--muted)}.muted{color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:16px}
+.narrow{max-width:420px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+label{display:flex;flex-direction:column;font-weight:600;font-size:.92rem;gap:4px}
+label.inline{flex-direction:row;align-items:center;gap:8px;margin:8px 0}
+input,select,button{font:inherit;padding:8px;border:1px solid #8795a1;border-radius:6px;background:#fff;color:var(--ink)}
+button{cursor:pointer;background:#e9eef3;font-weight:600}button.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+button:focus,input:focus,select:focus,a:focus{outline:3px solid #ffbf47;outline-offset:1px}
+.actions{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.cats{display:grid;gap:10px}
+.cat{border:1px solid var(--line);border-radius:6px;padding:10px}
+.cat .row{display:flex;gap:8px;align-items:flex-end}.cat .row select{flex:1;min-width:0}.cat .qty{width:80px}
+details.excl{margin-top:6px;font-size:.88rem;color:var(--muted)}details.excl li{margin:4px 0}
+.msg-error{background:var(--fail-bg);color:var(--fail-fg);padding:8px;border-radius:6px;border:1px solid #e3a3a3}
+.msg-ok{background:var(--ok-bg);color:var(--ok-fg);padding:8px;border-radius:6px;border:1px solid #9bcfae}
+.msg-warn{background:var(--warn-bg);color:var(--warn-fg);padding:8px;border-radius:6px;border:1px solid #e6c27a}
+.banner{padding:12px 14px;border-radius:8px;font-size:1.15rem;font-weight:700;border:2px solid}
+.banner.PASS{background:var(--ok-bg);color:var(--ok-fg);border-color:var(--ok-fg)}
+.banner.WARN{background:var(--warn-bg);color:var(--warn-fg);border-color:var(--warn-fg)}
+.banner.FAIL{background:var(--fail-bg);color:var(--fail-fg);border-color:var(--fail-fg)}
+ul.logs{list-style:none;margin:8px 0;padding:0}
+ul.logs li{display:flex;gap:10px;padding:8px;margin:6px 0;border-radius:6px;border-left:6px solid;font-size:.93rem}
+ul.logs li.PASS{background:var(--ok-bg);border-color:var(--ok-fg);color:var(--ok-fg)}
+ul.logs li.WARN{background:var(--warn-bg);border-color:var(--warn-fg);color:var(--warn-fg)}
+ul.logs li.FAIL{background:var(--fail-bg);border-color:var(--fail-fg);color:var(--fail-fg)}
+.tag{font-weight:700;white-space:nowrap}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:8px 0}.kv dt{font-weight:600}.kv dd{margin:0}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem;background:#fff}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:#e9eef3}
+.sr{position:absolute;left:-9999px}
+.between{display:flex;justify-content:space-between;align-items:center;gap:12px}
+fieldset{border:1px solid var(--line);border-radius:6px;margin-top:12px}
+small.note{color:var(--muted);display:block;margin-top:6px}
+.cats{grid-template-columns:minmax(0,1fr)}
+.cat{min-width:0}.cat .row label.grow{flex:1;min-width:0}.cat .row select{width:100%}
+.layout>.panel{min-width:0}
+.linkbtn{text-decoration:none;display:inline-block;margin-top:12px}

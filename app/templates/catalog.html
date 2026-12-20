@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}SpecMatch · Catálogo{% endblock %}
+{% block content %}
+<h1>Catálogo de componentes</h1>
+<p class="lead">Especificaciones registradas con su fuente y las notas de incertidumbre.</p>
+<label class="inline">Categoría <select id="cat-filter"><option value="">Todas</option></select></label>
+<div class="table-wrap"><table id="cat-table"><caption class="sr">Componentes del catálogo</caption>
+<thead><tr><th>Categoría</th><th>Componente</th><th>Especificaciones</th><th>Precio ref. (MXN)</th><th>Fuente</th></tr></thead><tbody></tbody></table></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='catalog.js') }}"></script>{% endblock %}

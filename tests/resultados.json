@@ -1,0 +1,1026 @@
+[
+  {
+    "case": "CP-01",
+    "req": "RF-03",
+    "rule": "REG-01",
+    "title": "Regla no evaluable si falta un componente",
+    "test": "tests/test_rules.py::test_reg01_missing_component",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-01",
+    "req": "RF-03",
+    "rule": "REG-01",
+    "title": "Socket CPU-placa coincide / no coincide",
+    "test": "tests/test_rules.py::test_reg01_socket[Ryzen 5 5600-TUF Gaming B550-PLUS-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-01",
+    "req": "RF-03",
+    "rule": "REG-01",
+    "title": "Socket CPU-placa coincide / no coincide",
+    "test": "tests/test_rules.py::test_reg01_socket[Ryzen 5 5600-Z790 TOMAHAWK-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-01",
+    "req": "RF-03",
+    "rule": "REG-01",
+    "title": "Socket CPU-placa coincide / no coincide",
+    "test": "tests/test_rules.py::test_reg01_socket[Ryzen 5 7600-B650 AORUS-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-01",
+    "req": "RF-03",
+    "rule": "REG-01",
+    "title": "Socket CPU-placa coincide / no coincide",
+    "test": "tests/test_rules.py::test_reg01_socket[Ryzen 5 7600-TUF Gaming B550-PLUS-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-01",
+    "req": "RF-03",
+    "rule": "REG-01",
+    "title": "Socket CPU-placa coincide / no coincide",
+    "test": "tests/test_rules.py::test_reg01_socket[i5-12400F-PRO B760M-A-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-01",
+    "req": "RF-03",
+    "rule": "REG-01",
+    "title": "Socket CPU-placa coincide / no coincide",
+    "test": "tests/test_rules.py::test_reg01_socket[i5-13600K-B650 AORUS-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-02",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Tipo de memoria DDR4/DDR5 coherente entre RAM, placa y CPU",
+    "test": "tests/test_rules.py::test_reg03_memory_type[Fury Beast 16GB-B650 AORUS-Ryzen 5 7600-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-02",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Tipo de memoria DDR4/DDR5 coherente entre RAM, placa y CPU",
+    "test": "tests/test_rules.py::test_reg03_memory_type[Fury Beast 16GB-PRO B760M-A-Ryzen 5 7600-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-02",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Tipo de memoria DDR4/DDR5 coherente entre RAM, placa y CPU",
+    "test": "tests/test_rules.py::test_reg03_memory_type[Fury Beast 16GB-PRO B760M-A-i5-12400F-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-02",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Tipo de memoria DDR4/DDR5 coherente entre RAM, placa y CPU",
+    "test": "tests/test_rules.py::test_reg03_memory_type[Fury Beast 32GB (2x16GB) DDR5-TUF Gaming B550-PLUS-Ryzen 5 5600-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-02",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Tipo de memoria DDR4/DDR5 coherente entre RAM, placa y CPU",
+    "test": "tests/test_rules.py::test_reg03_memory_type[Fury Beast 32GB (2x16GB) DDR5-Z790 TOMAHAWK-i5-12400F-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-03",
+    "req": "RF-04",
+    "rule": "REG-04A",
+    "title": "Factor de forma de la placa soportado por el gabinete",
+    "test": "tests/test_rules.py::test_reg04a_form_factor[B550M DS3H-NR200P-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-03",
+    "req": "RF-04",
+    "rule": "REG-04A",
+    "title": "Factor de forma de la placa soportado por el gabinete",
+    "test": "tests/test_rules.py::test_reg04a_form_factor[B550M DS3H-Q300L-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-03",
+    "req": "RF-04",
+    "rule": "REG-04A",
+    "title": "Factor de forma de la placa soportado por el gabinete",
+    "test": "tests/test_rules.py::test_reg04a_form_factor[B650 AORUS-4000D-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-03",
+    "req": "RF-04",
+    "rule": "REG-04A",
+    "title": "Factor de forma de la placa soportado por el gabinete",
+    "test": "tests/test_rules.py::test_reg04a_form_factor[B650 AORUS-NR200P-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-03",
+    "req": "RF-04",
+    "rule": "REG-04A",
+    "title": "Factor de forma de la placa soportado por el gabinete",
+    "test": "tests/test_rules.py::test_reg04a_form_factor[B650 AORUS-Q300L-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-03",
+    "req": "RF-04",
+    "rule": "REG-04A",
+    "title": "Factor de forma de la placa soportado por el gabinete",
+    "test": "tests/test_rules.py::test_reg04a_form_factor[PRO B760M-A-H510-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-04",
+    "req": "RF-04",
+    "rule": "REG-04B",
+    "title": "Longitud de GPU: valores limite del gabinete (330 mm)",
+    "test": "tests/test_rules.py::test_reg04b_boundary[329-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-04",
+    "req": "RF-04",
+    "rule": "REG-04B",
+    "title": "Longitud de GPU: valores limite del gabinete (330 mm)",
+    "test": "tests/test_rules.py::test_reg04b_boundary[330-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-04",
+    "req": "RF-04",
+    "rule": "REG-04B",
+    "title": "Longitud de GPU: valores limite del gabinete (330 mm)",
+    "test": "tests/test_rules.py::test_reg04b_boundary[331-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-04",
+    "req": "RF-04",
+    "rule": "REG-04B",
+    "title": "GPU reales del catalogo contra gabinetes",
+    "test": "tests/test_rules.py::test_reg04b_catalog[RTX 4060 OC-NR200P-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-04",
+    "req": "RF-04",
+    "rule": "REG-04B",
+    "title": "GPU reales del catalogo contra gabinetes",
+    "test": "tests/test_rules.py::test_reg04b_catalog[RTX 4070 Ti SUPER-NR200P-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-04",
+    "req": "RF-04",
+    "rule": "REG-04B",
+    "title": "GPU reales del catalogo contra gabinetes",
+    "test": "tests/test_rules.py::test_reg04b_catalog[RTX 4070 Ti SUPER-Q300L-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-04",
+    "req": "RF-04",
+    "rule": "REG-04B",
+    "title": "GPU reales del catalogo contra gabinetes",
+    "test": "tests/test_rules.py::test_reg04b_catalog[RTX 4090-NR200P-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-05A",
+    "req": "RF-03",
+    "rule": "REG-02",
+    "title": "CPU documentado como no soportado -> FAIL/CRITICAL",
+    "test": "tests/test_rules.py::test_reg02_not_supported",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-05B",
+    "req": "RF-03",
+    "rule": "REG-02",
+    "title": "BIOS minima requerida -> WARN/WARNING informativo",
+    "test": "tests/test_rules.py::test_reg02_bios_warning",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-05C",
+    "req": "RF-03",
+    "rule": "REG-02",
+    "title": "Sin informacion de soporte -> WARN/INFO, no se infiere incompatibilidad",
+    "test": "tests/test_rules.py::test_reg02_no_information",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-05D",
+    "req": "RF-03",
+    "rule": "REG-02",
+    "title": "Soporte documentado sin BIOS minima -> PASS",
+    "test": "tests/test_rules.py::test_reg02_supported",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-05E",
+    "req": "RF-03",
+    "rule": "REG-02",
+    "title": "Comparacion de BIOS semantica, no lexicografica",
+    "test": "tests/test_rules.py::test_bios_version_compare",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "La interfaz indica que el TDP no es consumo medido; sin CPU/GPU no evalua",
+    "test": "tests/test_power_balance.py::test_power_disclaimer_and_missing",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Valores exactos de la formula y redondeo comercial",
+    "test": "tests/test_power_balance.py::test_power_exact_values",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Formula (TDP CPU + TDP GPU + 100 W) x 1.25 con cualquier par CPU/GPU del catalogo",
+    "test": "tests/test_power_balance.py::test_power_formula[RTX 4060 OC-Ryzen 5 5600]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Formula (TDP CPU + TDP GPU + 100 W) x 1.25 con cualquier par CPU/GPU del catalogo",
+    "test": "tests/test_power_balance.py::test_power_formula[RTX 4060 OC-Ryzen 7 7800X3D]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Formula (TDP CPU + TDP GPU + 100 W) x 1.25 con cualquier par CPU/GPU del catalogo",
+    "test": "tests/test_power_balance.py::test_power_formula[RTX 4060 OC-i5-13600K]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Formula (TDP CPU + TDP GPU + 100 W) x 1.25 con cualquier par CPU/GPU del catalogo",
+    "test": "tests/test_power_balance.py::test_power_formula[RTX 4090-Ryzen 5 5600]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Formula (TDP CPU + TDP GPU + 100 W) x 1.25 con cualquier par CPU/GPU del catalogo",
+    "test": "tests/test_power_balance.py::test_power_formula[RTX 4090-Ryzen 7 7800X3D]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Formula (TDP CPU + TDP GPU + 100 W) x 1.25 con cualquier par CPU/GPU del catalogo",
+    "test": "tests/test_power_balance.py::test_power_formula[RTX 4090-i5-13600K]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Formula (TDP CPU + TDP GPU + 100 W) x 1.25 con cualquier par CPU/GPU del catalogo",
+    "test": "tests/test_power_balance.py::test_power_formula[RX 7800 XT-Ryzen 5 5600]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Formula (TDP CPU + TDP GPU + 100 W) x 1.25 con cualquier par CPU/GPU del catalogo",
+    "test": "tests/test_power_balance.py::test_power_formula[RX 7800 XT-Ryzen 7 7800X3D]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Formula (TDP CPU + TDP GPU + 100 W) x 1.25 con cualquier par CPU/GPU del catalogo",
+    "test": "tests/test_power_balance.py::test_power_formula[RX 7800 XT-i5-13600K]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "PSU: limite exacto = PASS; por debajo = WARN/WARNING; nunca FAIL",
+    "test": "tests/test_power_balance.py::test_psu_boundary_and_never_fail",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-06",
+    "req": "RF-05",
+    "rule": "REG-05",
+    "title": "Notas de incertidumbre de CPU/GPU se propagan al resultado",
+    "test": "tests/test_power_balance.py::test_uncertainty_notes",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-07",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Capacidad total: valores limite (kits instalados)",
+    "test": "tests/test_rules.py::test_reg03_capacity_boundary[1-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-07",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Capacidad total: valores limite (kits instalados)",
+    "test": "tests/test_rules.py::test_reg03_capacity_boundary[3-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-07",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Capacidad total: valores limite (kits instalados)",
+    "test": "tests/test_rules.py::test_reg03_capacity_boundary[4-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-07",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Capacidad total: valores limite (kits instalados)",
+    "test": "tests/test_rules.py::test_reg03_capacity_boundary[5-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-07",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Frecuencia superior a la soportada -> WARN/INFO",
+    "test": "tests/test_rules.py::test_reg03_frequency",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-07",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Datos faltantes -> WARN/INFO sin inferir incompatibilidad; SO-DIMM -> WARN/WARNING",
+    "test": "tests/test_rules.py::test_reg03_missing_data_and_format",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-07",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Ranuras: modulos del kit x cantidad vs ranuras de la placa",
+    "test": "tests/test_rules.py::test_reg03_slots_boundary[1-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-07",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Ranuras: modulos del kit x cantidad vs ranuras de la placa",
+    "test": "tests/test_rules.py::test_reg03_slots_boundary[2-PASS]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-07",
+    "req": "RF-03",
+    "rule": "REG-03",
+    "title": "Ranuras: modulos del kit x cantidad vs ranuras de la placa",
+    "test": "tests/test_rules.py::test_reg03_slots_boundary[3-FAIL]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-08",
+    "req": "RF-06",
+    "rule": null,
+    "title": "Balance cualitativo segun resolucion y uso",
+    "test": "tests/test_power_balance.py::test_balance[Ryzen 5 5600-RTX 4090-1080p-gaming-gpu_heavy]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-08",
+    "req": "RF-06",
+    "rule": null,
+    "title": "Balance cualitativo segun resolucion y uso",
+    "test": "tests/test_power_balance.py::test_balance[Ryzen 5 7600-RTX 4060 Ti-1080p-gaming-balanced]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-08",
+    "req": "RF-06",
+    "rule": null,
+    "title": "Balance cualitativo segun resolucion y uso",
+    "test": "tests/test_power_balance.py::test_balance[Ryzen 5 7600-RTX 4090-1080p-gaming-gpu_heavy]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-08",
+    "req": "RF-06",
+    "rule": null,
+    "title": "Balance cualitativo segun resolucion y uso",
+    "test": "tests/test_power_balance.py::test_balance[Ryzen 5 7600-RTX 4090-4K-gaming-balanced]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-08",
+    "req": "RF-06",
+    "rule": null,
+    "title": "Balance cualitativo segun resolucion y uso",
+    "test": "tests/test_power_balance.py::test_balance[Ryzen 7 7800X3D-RTX 4060 OC-1080p-gaming-cpu_heavy]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-08",
+    "req": "RF-06",
+    "rule": null,
+    "title": "Balance cualitativo segun resolucion y uso",
+    "test": "tests/test_power_balance.py::test_balance[Ryzen 7 7800X3D-RTX 4060 OC-1080p-workstation-cpu_heavy]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-08",
+    "req": "RF-06",
+    "rule": null,
+    "title": "Balance: limites exactos del perfil y casos no evaluables",
+    "test": "tests/test_power_balance.py::test_balance_boundaries_and_not_evaluable",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-09",
+    "req": "RF-02",
+    "rule": "REG-04B",
+    "title": "Elegir gabinete pequeno excluye GPU largas y placas ATX",
+    "test": "tests/test_flow.py::test_filter_by_case",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-09",
+    "req": "RF-02",
+    "rule": "REG-01",
+    "title": "Elegir placa AM5 oculta CPUs de otro socket y explica el motivo",
+    "test": "tests/test_flow.py::test_filter_cpu_by_motherboard",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-09",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Sin seleccion previa todas las opciones activas son compatibles",
+    "test": "tests/test_flow.py::test_filter_empty_selection",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-09",
+    "req": "RF-02",
+    "rule": null,
+    "title": "El filtrado no oculta por datos faltantes (solo por FAIL) y omite componentes dados de baja",
+    "test": "tests/test_flow.py::test_filter_inactive_and_unknown_support",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-09",
+    "req": "RF-02",
+    "rule": "REG-03",
+    "title": "Elegir placa DDR5 deja solo RAM DDR5",
+    "test": "tests/test_flow.py::test_filter_ram_by_motherboard",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-10",
+    "req": "RF-03",
+    "rule": null,
+    "title": "Prioridad FAIL > WARN > PASS al consolidar",
+    "test": "tests/test_flow.py::test_consolidation_priority",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-10",
+    "req": "RF-03",
+    "rule": null,
+    "title": "Configuracion de 7 componentes compatible: estado global PASS",
+    "test": "tests/test_flow.py::test_full_clean_build",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-10",
+    "req": "RF-03",
+    "rule": null,
+    "title": "Configuracion incompleta: reglas no evaluables como WARN/INFO, sin FAIL falsos",
+    "test": "tests/test_flow.py::test_incomplete_build",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-10",
+    "req": "RF-03",
+    "rule": null,
+    "title": "Configuracion con multiples incompatibilidades se reportan todas",
+    "test": "tests/test_flow.py::test_multiple_failures",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-11",
+    "req": "RF-07",
+    "rule": null,
+    "title": "La validacion persiste configuracion, ejecucion y registros por regla",
+    "test": "tests/test_flow.py::test_persistence_of_run",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-11",
+    "req": "RF-07",
+    "rule": null,
+    "title": "Fallo al guardar la configuracion: ROLLBACK, sin filas huerfanas",
+    "test": "tests/test_flow.py::test_rollback_on_failure",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "API: cuerpo no JSON o tipos incorrectos producen 400, no errores 500",
+    "test": "tests/test_admin_security.py::test_api_robustness[None]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "API: cuerpo no JSON o tipos incorrectos producen 400, no errores 500",
+    "test": "tests/test_admin_security.py::test_api_robustness[payload1]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "API: cuerpo no JSON o tipos incorrectos producen 400, no errores 500",
+    "test": "tests/test_admin_security.py::test_api_robustness[payload3]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "API: cuerpo no JSON o tipos incorrectos producen 400, no errores 500",
+    "test": "tests/test_admin_security.py::test_api_robustness[payload4]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "API: cuerpo no JSON o tipos incorrectos producen 400, no errores 500",
+    "test": "tests/test_admin_security.py::test_api_robustness[payload5]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "API: cuerpo no JSON o tipos incorrectos producen 400, no errores 500",
+    "test": "tests/test_admin_security.py::test_api_robustness[texto]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Entradas invalidas se rechazan antes de persistir",
+    "test": "tests/test_flow.py::test_request_validation[<lambda>-Cantidad invalida]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Entradas invalidas se rechazan antes de persistir",
+    "test": "tests/test_flow.py::test_request_validation[<lambda>-Resolucion]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Entradas invalidas se rechazan antes de persistir",
+    "test": "tests/test_flow.py::test_request_validation[<lambda>-Solo se permite un componente]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Entradas invalidas se rechazan antes de persistir",
+    "test": "tests/test_flow.py::test_request_validation[<lambda>-al menos]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Entradas invalidas se rechazan antes de persistir",
+    "test": "tests/test_flow.py::test_request_validation[<lambda>-invalido]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Entradas invalidas se rechazan antes de persistir",
+    "test": "tests/test_flow.py::test_request_validation[<lambda>-no existe]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Entradas invalidas se rechazan antes de persistir",
+    "test": "tests/test_flow.py::test_request_validation[<lambda>-nombre]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Entradas invalidas se rechazan antes de persistir",
+    "test": "tests/test_flow.py::test_request_validation[<lambda>-repetido]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-12",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Entradas invalidas se rechazan antes de persistir",
+    "test": "tests/test_flow.py::test_request_validation[<lambda>-uso]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-13",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Restricciones SQLite: una unidad por categoria, FK compuesta, CHECK y cascadas",
+    "test": "tests/test_flow.py::test_db_constraints",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-13",
+    "req": "RF-01",
+    "rule": null,
+    "title": "El catalogo semilla tiene 30 componentes con fuente y 21 tablas",
+    "test": "tests/test_flow.py::test_seed_integrity",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Administrador registra, edita y da de baja componentes",
+    "test": "tests/test_admin_security.py::test_admin_crud",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "No se permite registrar un componente duplicado",
+    "test": "tests/test_admin_security.py::test_admin_duplicate",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>0]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>10]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>1]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>2]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>3]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>4]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>5]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>6]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>7]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>8]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Validacion de especificaciones: tipos, rangos, campos y duplicados",
+    "test": "tests/test_admin_security.py::test_admin_input_validation[<lambda>9]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-14",
+    "req": "RF-01",
+    "rule": null,
+    "title": "Fuentes tecnicas y soporte CPU/BIOS administrables",
+    "test": "tests/test_admin_security.py::test_admin_sources_and_support",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-15",
+    "req": "RNF-04",
+    "rule": null,
+    "title": "Reglas desacopladas: desactivar una regla desde el panel cambia el motor sin tocar la interfaz",
+    "test": "tests/test_admin_security.py::test_rule_toggle",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-16",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "Control de acceso: rutas de administracion exigen sesion de administrador",
+    "test": "tests/test_admin_security.py::test_access_control[get-/api/admin/cpu-support]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-16",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "Control de acceso: rutas de administracion exigen sesion de administrador",
+    "test": "tests/test_admin_security.py::test_access_control[get-/api/admin/rules]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-16",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "Control de acceso: rutas de administracion exigen sesion de administrador",
+    "test": "tests/test_admin_security.py::test_access_control[get-/api/components?include_inactive=1]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-16",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "Control de acceso: rutas de administracion exigen sesion de administrador",
+    "test": "tests/test_admin_security.py::test_access_control[post-/api/admin/components/1/deactivate]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-16",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "Control de acceso: rutas de administracion exigen sesion de administrador",
+    "test": "tests/test_admin_security.py::test_access_control[post-/api/admin/components]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-16",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "Control de acceso: rutas de administracion exigen sesion de administrador",
+    "test": "tests/test_admin_security.py::test_access_control[post-/api/admin/rules/1/active]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-16",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "Control de acceso: rutas de administracion exigen sesion de administrador",
+    "test": "tests/test_admin_security.py::test_access_control[put-/api/admin/components/1]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-16",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "Login: credenciales invalidas, mensaje uniforme y bloqueo por intentos",
+    "test": "tests/test_admin_security.py::test_login_and_lockout",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-16",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "Cierre de sesion invalida el acceso y se exige JSON (mitigacion CSRF)",
+    "test": "tests/test_admin_security.py::test_logout_and_json_required",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-16",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "La contrasena se guarda como hash bcrypt con salt (no cifrado reversible)",
+    "test": "tests/test_admin_security.py::test_password_hashing",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-17",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "Entradas con intentos de inyeccion SQL no alteran la base ni producen errores",
+    "test": "tests/test_admin_security.py::test_sql_injection",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-17",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "XSS: cabeceras CSP, sin scripts en linea y componentes con HTML se muestran como texto",
+    "test": "tests/test_admin_security.py::test_xss_headers_and_templates",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-17",
+    "req": "RNF-03",
+    "rule": null,
+    "title": "XSS en navegador: un componente con HTML/JS se muestra como texto y no se ejecuta",
+    "test": "tests/test_nonfunctional.py::test_xss_in_browser",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-18",
+    "req": "RF-07",
+    "rule": null,
+    "title": "Exportacion de ficha tecnica PDF con estado, demanda y presupuesto",
+    "test": "tests/test_admin_security.py::test_export_pdf",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-18",
+    "req": "RF-07",
+    "rule": null,
+    "title": "El PDF contiene los datos de la configuracion (texto extraible)",
+    "test": "tests/test_admin_security.py::test_pdf_content",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-19",
+    "req": "RNF-01",
+    "rule": null,
+    "title": "Validacion con un catalogo de 1,000 registros: p95 < 300 ms",
+    "test": "tests/test_nonfunctional.py::test_performance_1000_records",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-19",
+    "req": "RNF-01",
+    "rule": null,
+    "title": "Validacion de 7 componentes: p95 < 300 ms (catalogo semilla)",
+    "test": "tests/test_nonfunctional.py::test_performance_seed_catalog",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-20",
+    "req": "RNF-02",
+    "rule": null,
+    "title": "Contraste WCAG AA (>= 4.5:1) de los estados y de los textos base",
+    "test": "tests/test_nonfunctional.py::test_contrast_wcag_aa",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-20",
+    "req": "RNF-02",
+    "rule": null,
+    "title": "Las alertas combinan color + icono + texto descriptivo",
+    "test": "tests/test_nonfunctional.py::test_status_icons_and_text",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-21",
+    "req": "RNF-05",
+    "rule": null,
+    "title": "Interfaz responsiva: sin desbordamiento horizontal en 390 px y 1280 px",
+    "test": "tests/test_nonfunctional.py::test_responsive[/-1280]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-21",
+    "req": "RNF-05",
+    "rule": null,
+    "title": "Interfaz responsiva: sin desbordamiento horizontal en 390 px y 1280 px",
+    "test": "tests/test_nonfunctional.py::test_responsive[/-390]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-21",
+    "req": "RNF-05",
+    "rule": null,
+    "title": "Interfaz responsiva: sin desbordamiento horizontal en 390 px y 1280 px",
+    "test": "tests/test_nonfunctional.py::test_responsive[/-768]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-21",
+    "req": "RNF-05",
+    "rule": null,
+    "title": "Interfaz responsiva: sin desbordamiento horizontal en 390 px y 1280 px",
+    "test": "tests/test_nonfunctional.py::test_responsive[/catalogo-1280]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-21",
+    "req": "RNF-05",
+    "rule": null,
+    "title": "Interfaz responsiva: sin desbordamiento horizontal en 390 px y 1280 px",
+    "test": "tests/test_nonfunctional.py::test_responsive[/catalogo-390]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-21",
+    "req": "RNF-05",
+    "rule": null,
+    "title": "Interfaz responsiva: sin desbordamiento horizontal en 390 px y 1280 px",
+    "test": "tests/test_nonfunctional.py::test_responsive[/catalogo-768]",
+    "outcome": "PASSED"
+  },
+  {
+    "case": "CP-22",
+    "req": "RF-02",
+    "rule": null,
+    "title": "Flujo de usuario en navegador: seleccionar, filtrar, validar y ver el resultado",
+    "test": "tests/test_nonfunctional.py::test_ui_flow",
+    "outcome": "PASSED"
+  }
+]
